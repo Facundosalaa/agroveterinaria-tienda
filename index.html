@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agroveterinaria Gross — Tienda · Todo para tu animal, del hogar al campo</title>
+<meta name="description" content="Tienda online de Agroveterinaria Gross. Balanceados, salud animal, antiparasitarios y productos para el campo. Envíos en Oberá y pago con Mercado Pago.">
+<link rel="icon" href="assets/favicon-32.png" type="image/png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Ticker -->
+<div class="ticker">
+  <div class="ticker__track">
+    <span>Envío gratis en Oberá desde $60.000</span>
+    <span>Pagá hasta en 12 cuotas con Mercado Pago</span>
+    <span>Retiro gratis en el local</span>
+    <span>Del hogar al campo, a un clic</span>
+    <span>Envío gratis en Oberá desde $60.000</span>
+    <span>Pagá hasta en 12 cuotas con Mercado Pago</span>
+    <span>Retiro gratis en el local</span>
+    <span>Del hogar al campo, a un clic</span>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="index.html" aria-label="Inicio"><img class="nav__logo" src="assets/logo.png" alt="Agroveterinaria Gross"></a>
+    <div class="nav__links">
+      <a href="#catalogo" class="ulink">Catálogo</a>
+      <a href="#categorias" class="ulink">Líneas</a>
+      <a href="#campo" class="ulink">Campo</a>
+      <a href="#como" class="ulink">Cómo compro</a>
+      <a href="https://www.agroveterinariagross.com.ar/" target="_blank" rel="noopener" class="ulink">Servicios ↗</a>
+    </div>
+    <div class="nav__actions">
+      <button class="icon-btn" id="btnSearch" aria-label="Buscar"><span data-icon="search"></span></button>
+      <button class="icon-btn" id="btnAccount" aria-label="Mi cuenta"><span data-icon="user"></span></button>
+      <button class="icon-btn" id="btnCart" aria-label="Carrito">
+        <span data-icon="cart"></span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn nav__burger" id="navBurger" aria-label="Menú"><span data-icon="menu"></span></button>
+    </div>
+  </div>
+  <div class="nav__mobile" id="navMobile">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#categorias">Líneas</a>
+    <a href="#campo">Campo</a>
+    <a href="#como">Cómo compro</a>
+    <a href="https://www.agroveterinariagross.com.ar/" target="_blank" rel="noopener">Servicios ↗</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="wrap hero__grid">
+    <div class="reveal in">
+      <span class="label">Tienda online · Oberá</span>
+      <h1 class="display">Todo para tu animal,<br><span class="italic-accent">del hogar al campo.</span></h1>
+      <p class="lead">Comprá balanceados, salud animal, antiparasitarios y todo para la producción. Te lo llevamos a casa o al campo, con pago seguro por Mercado Pago.</p>
+      <div class="hero__cta">
+        <a href="#catalogo" class="btn btn-primary btn-lg">Ver catálogo <span class="btn__ic" data-icon="arrowRight"></span></a>
+        <a href="#campo" class="btn btn-ghost btn-lg">Soluciones para el campo</a>
+      </div>
+      <div class="hero__meta">
+        <div><div class="n">+1.200</div><div class="k">Pedidos entregados</div></div>
+        <div><div class="n">+800</div><div class="k">Productos en stock</div></div>
+        <div><div class="n">24 h</div><div class="k">Despacho en Oberá</div></div>
+      </div>
+    </div>
+    <div class="hero__art reveal in" aria-hidden="true">
+      <div class="bezel">
+        <div class="bezel__core">
+          <img class="hero-photo" src="assets/img/hero.png" alt="Veterinaria de Agroveterinaria Gross atendiendo a un perro Border Collie">
+        </div>
+      </div>
+      <span class="tag tag-lime tag-float dot">En stock hoy</span>
+      <div class="float-card">
+        <div class="ic"><span data-icon="truck"></span></div>
+        <div>
+          <div style="font-family:var(--font-display);font-size:1.05rem;line-height:1.1">Envío en 24 h</div>
+          <div class="muted" style="font-size:.82rem">En Oberá y la zona, o retirá en el local.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Categorías / Líneas -->
+<section id="categorias" class="wrap" style="margin-top:40px">
+  <div class="section-head reveal">
+    <div>
+      <span class="label">Categorías</span>
+      <h2 class="display">Comprá por categoría</h2>
+    </div>
+    <a href="#catalogo" class="ulink muted" style="font-size:.9rem">Ver todo el catálogo →</a>
+  </div>
+  <div class="cats" id="catsGrid"></div>
+</section>
+
+<!-- Catálogo -->
+<section id="catalogo" class="wrap" style="margin-top:80px">
+  <div class="section-head reveal">
+    <div>
+      <span class="label">Catálogo</span>
+      <h2 class="display">Lo que más se lleva esta semana</h2>
+    </div>
+  </div>
+  <div class="filters reveal" id="filters"></div>
+  <div class="products" id="productGrid"></div>
+</section>
+
+<!-- Split Mercado Pago / envíos -->
+<section id="campo" class="wrap" style="margin-top:90px">
+  <div class="split reveal">
+    <div class="split__copy">
+      <img class="split-bg" src="assets/img/campo-negro.png" alt="">
+      <span class="label on-dark">Para productores</span>
+      <h2>El campo también<br>se abastece online.</h2>
+      <p>Sanidad para el rodeo, balanceados por bolsa y suplementos minerales. Coordinamos la entrega hasta la tranquera y pagás cómodo con Mercado Pago.</p>
+      <div class="hero__cta">
+        <button class="btn btn-lime" data-filter="campo">Ver línea de campo <span class="btn__ic" data-icon="arrowRight"></span></button>
+      </div>
+    </div>
+    <div class="split__art">
+      <img class="split-illus" src="assets/img/campo-bordo.png" alt="Productos GROSS para el campo: balanceados, sanidad animal y entrega a la tranquera">
+    </div>
+  </div>
+</section>
+
+<!-- Cómo compro -->
+<section id="como" class="wrap" style="margin-top:90px">
+  <div class="section-head reveal">
+    <div>
+      <span class="label">Cómo compro</span>
+      <h2 class="display">Tres pasos, sin vueltas</h2>
+    </div>
+  </div>
+  <div class="steps">
+    <div class="step reveal">
+      <div class="num">01</div>
+      <h3>Elegí tus productos</h3>
+      <p class="muted">Navegá el catálogo y sumá al carrito. Te mostramos stock real y presentación.</p>
+    </div>
+    <div class="step reveal">
+      <div class="num">02</div>
+      <h3>Pagá con Mercado Pago</h3>
+      <p class="muted">Checkout seguro, en cuotas o con dinero en cuenta. Sin crear contraseñas complicadas.</p>
+    </div>
+    <div class="step reveal">
+      <div class="num">03</div>
+      <h3>Recibí o retirá</h3>
+      <p class="muted">Envío a domicilio en Oberá y zona, o retiro en el local. Te avisamos cuando está listo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Reseñas -->
+<section class="wrap" style="margin-top:90px">
+  <div class="section-head reveal">
+    <div>
+      <span class="label">La voz de los clientes</span>
+      <h2 class="display">Gente que ya<br>nos eligió</h2>
+    </div>
+  </div>
+  <div class="reviews-wall" id="reviews"></div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img class="footer__logo" src="assets/logo.png" alt="Agroveterinaria Gross">
+      <p>La tienda online de Agroveterinaria Gross. Comprá y recibí en Oberá, la zona y el campo — del hogar a la tranquera.</p>
+    </div>
+    <div>
+      <h4>Tienda</h4>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#categorias">Líneas</a>
+      <a href="#campo">Campo & Agro</a>
+      <a href="#" id="footAccount">Mi cuenta</a>
+    </div>
+    <div>
+      <h4>Ayuda</h4>
+      <a href="#como">Cómo comprar</a>
+      <a href="#">Envíos y retiro</a>
+      <a href="#">Medios de pago</a>
+      <a href="https://wa.me/543764000000" target="_blank" rel="noopener">Consultas por WhatsApp ↗</a>
+    </div>
+    <div>
+      <h4>Veterinaria</h4>
+      <a href="https://www.agroveterinariagross.com.ar/" target="_blank" rel="noopener">Servicios y turnos ↗</a>
+      <a href="https://www.agroveterinariagross.com.ar/" target="_blank" rel="noopener">Sobre nosotros ↗</a>
+      <a href="https://www.agroveterinariagross.com.ar/" target="_blank" rel="noopener">Ir al sitio principal ↗</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 Agroveterinaria Gross · Tienda online. Prototipo.</span>
+    <span>Pagos con Mercado Pago · <a href="admin.html" class="ulink">Panel admin</a></span>
+  </div>
+</footer>
+
+<!-- ============ Carrito drawer ============ -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Carrito de compras">
+  <div class="drawer__head">
+    <h3>Tu carrito</h3>
+    <button class="icon-btn" id="closeCart" aria-label="Cerrar"><span data-icon="x"></span></button>
+  </div>
+  <div class="drawer__body" id="cartBody"></div>
+  <div class="drawer__foot" id="cartFoot"></div>
+</aside>
+
+<!-- ============ Quick view ============ -->
+<div class="modal" id="qvModal">
+  <div class="modal__box">
+    <button class="modal__close" id="qvClose" aria-label="Cerrar"><span data-icon="x"></span></button>
+    <div class="qv" id="qvContent"></div>
+  </div>
+</div>
+
+<!-- ============ Cuenta / Auth ============ -->
+<div class="modal" id="authModal">
+  <div class="modal__box sm">
+    <button class="modal__close" id="authClose" aria-label="Cerrar"><span data-icon="x"></span></button>
+    <div class="auth" id="authContent"></div>
+  </div>
+</div>
+
+<!-- ============ Checkout ok ============ -->
+<div class="modal" id="okModal">
+  <div class="modal__box sm">
+    <div class="auth center" id="okContent"></div>
+  </div>
+</div>
+
+<!-- ============ Checkout (flujo) ============ -->
+<div class="modal" id="coModal">
+  <div class="modal__box co-box">
+    <button class="modal__close" id="coClose" aria-label="Cerrar"><span data-icon="x"></span></button>
+    <div id="coContent"></div>
+  </div>
+</div>
+
+<div class="toast-host" id="toastHost"></div>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+</body>
+</html>
